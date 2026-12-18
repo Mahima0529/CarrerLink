@@ -23,13 +23,7 @@ niche email alerts.
 
 ## Screenshot
 
-<div align="center">
-
-<img src="https://kommodo.ai/i/YycNl6FXNe0A6HR95fkO" alt="CarrerLink jobs search and filtering page" width="900">
-
-<strong>Browse jobs, search by keyword, and filter by city or niche.</strong>
-
-</div>
+![CarrerLink jobs search and filtering page — browse jobs, search by keyword, and filter by city or niche](docs/screenshots/carrerlink-jobs.png)
 
 ---
 
